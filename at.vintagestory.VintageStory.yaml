@@ -52,9 +52,9 @@ modules:
         # See: https://www.vintagestory.at/forums/topic/4018-permission-for-flatpak-package/?do=findComment&comment=17400
       - type: extra-data
         filename: vs_archive.tar.gz
-        url: https://cdn.vintagestory.at/gamefiles/stable/vs_client_linux-x64_1.22.7.tar.gz
-        sha256: 483cc6827a50c08c5c41ccd0262c6f1223c104e54ca7135c46605278d89f5de1
-        size: 619189956
+        url: https://cdn.vintagestory.at/gamefiles/stable/vs_client_linux-x64_1.22.8.tar.gz
+        sha256: e327a1a50e65b5d85d1c7f7ad8d8ddbe881c9c1b934ef0ab24fa0b5e06b52036
+        size: 619189874
         x-checker-data:
           type: html
           url: https://api.vintagestory.at/lateststable.txt
